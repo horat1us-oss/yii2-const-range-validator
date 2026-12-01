@@ -1,5 +1,5 @@
 # Yii2 ConstRange Validator
-[![Test & Lint](https://github.com/Horat1us/yii2-const-range-validator/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/Horat1us/yii2-const-range-validator/actions/workflows/php.yml)
+[![Test & Lint](https://github.com/horat1us-oss/yii2-const-range-validator/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-const-range-validator/actions/workflows/php.yml)
 [![codecov](https://codecov.io/gh/Horat1us/yii2-const-range-validator/branch/master/graph/badge.svg)](https://codecov.io/gh/Horat1us/yii2-const-range-validator)
 
 This package provides validator that allows use class constants as `\yii\validators\RangeValidator::range`.  
