@@ -1,6 +1,9 @@
 # Yii2 ConstRange Validator
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-const-range-validator/version)](https://packagist.org/packages/horat1us/yii2-const-range-validator)
+[![Total Downloads](https://poser.pugx.org/horat1us/yii2-const-range-validator/downloads)](https://packagist.org/packages/horat1us/yii2-const-range-validator)
 [![Test & Lint](https://github.com/horat1us-oss/yii2-const-range-validator/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-const-range-validator/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/Horat1us/yii2-const-range-validator/branch/master/graph/badge.svg)](https://codecov.io/gh/Horat1us/yii2-const-range-validator)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-const-range-validator/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-const-range-validator)
+[![License](https://poser.pugx.org/horat1us/yii2-const-range-validator/license)](https://packagist.org/packages/horat1us/yii2-const-range-validator)
 
 This package provides validator that allows use class constants as `\yii\validators\RangeValidator::range`.  
 Main purpose is to prevent errors after adding new constants to classes 
