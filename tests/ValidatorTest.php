@@ -39,7 +39,7 @@ class ValidatorTest extends TestCase
 
         $this->expectException(base\NotSupportedException::class);
         $this->expectExceptionMessage(
-            'Horat1us\Yii\ConstRange\Validator does not support validateValue() without specifying range.'
+            'Horat1us\Yii\ConstRange\Validator does not support validateValue() without specifying range.',
         );
 
         $this->validator->validate(static::TYPE_A);
@@ -52,7 +52,7 @@ class ValidatorTest extends TestCase
 
         $this->expectException(base\NotSupportedException::class);
         $this->expectExceptionMessage(
-            'Horat1us\Yii\ConstRange\Validator does not support validateValue() without specifying target class.'
+            'Horat1us\Yii\ConstRange\Validator does not support validateValue() without specifying target class.',
         );
 
         $this->validator->validate(static::TYPE_A);
@@ -64,7 +64,7 @@ class ValidatorTest extends TestCase
         $this->validator->targetClass = static::class;
 
         $this->assertFalse(
-            $this->validator->validate((int)static::TYPE_NUMBER)
+            $this->validator->validate((int) static::TYPE_NUMBER),
         );
     }
 
@@ -74,14 +74,14 @@ class ValidatorTest extends TestCase
         $this->validator->except = [static::TYPE_A];
 
         $this->assertFalse(
-            $this->validator->validate(static::TYPE_A)
+            $this->validator->validate(static::TYPE_A),
         );
     }
 
     public function testValidateSuccess(): void
     {
         $this->assertTrue(
-            $this->validator->validate(static::TYPE_A)
+            $this->validator->validate(static::TYPE_A),
         );
     }
 
@@ -89,7 +89,7 @@ class ValidatorTest extends TestCase
     {
         $this->validator->filter = 'strval';
         $this->assertTrue(
-            $this->validator->validate((int)static::TYPE_NUMBER)
+            $this->validator->validate((int) static::TYPE_NUMBER),
         );
     }
 
