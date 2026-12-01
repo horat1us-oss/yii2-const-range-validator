@@ -21,7 +21,7 @@ class ArrayObject extends \ArrayObject
         string $prefix = '',
         array $exclude = [],
         int $flags = 0,
-        string $iterator_class = "ArrayIterator"
+        string $iterator_class = "ArrayIterator",
     ) {
         if (array_key_exists($class, static::$cache)) {
             $constants = static::$cache[$class];

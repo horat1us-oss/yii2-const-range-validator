@@ -42,13 +42,13 @@ class Validator extends validators\RangeValidator
     {
         if (is_null($this->prefix)) {
             throw new base\NotSupportedException(
-                static::class . ' does not support validateValue() without specifying range.'
+                static::class . ' does not support validateValue() without specifying range.',
             );
         }
 
         if (is_null($this->targetClass)) {
             throw new base\NotSupportedException(
-                static::class . ' does not support validateValue() without specifying target class.'
+                static::class . ' does not support validateValue() without specifying target class.',
             );
         }
 

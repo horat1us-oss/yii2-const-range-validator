@@ -24,7 +24,7 @@ class ArrayObjectTest extends TestCase
 
         $this->assertEquals(
             ['TYPE_A' => static::TYPE_A, 'TYPE_B' => static::TYPE_B, 'NOT_TYPE_C' => static::NOT_TYPE_C,],
-            $object->getArrayCopy()
+            $object->getArrayCopy(),
         );
     }
 
@@ -34,7 +34,7 @@ class ArrayObjectTest extends TestCase
 
         $this->assertEquals(
             ['TYPE_A' => static::TYPE_A, 'NOT_TYPE_C' => static::NOT_TYPE_C,],
-            $object->getArrayCopy()
+            $object->getArrayCopy(),
         );
     }
 
@@ -44,7 +44,7 @@ class ArrayObjectTest extends TestCase
 
         $this->assertEquals(
             ['TYPE_A' => static::TYPE_A, 'TYPE_B' => static::TYPE_B,],
-            $object->getArrayCopy()
+            $object->getArrayCopy(),
         );
     }
 }
