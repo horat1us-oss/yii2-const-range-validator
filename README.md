@@ -9,8 +9,8 @@ This package provides validator that allows use class constants as `\yii\validat
 Main purpose is to prevent errors after adding new constants to classes 
 (forgot to update validation rule).  
 
-Previous implementation was available in [horat1us/yii2-base](https://github.com/Horat1us/yii2-base) package
-as [ConstRangeValidator](https://github.com/Horat1us/yii2-base/blob/1.16.0/src/Validators/ConstRangeValidator.php). 
+Previous implementation was available in [horat1us/yii2-base](https://github.com/horat1us-oss/yii2-base) package
+as [ConstRangeValidator](https://github.com/horat1us-oss/yii2-base/blob/1.16.0/src/Validators/ConstRangeValidator.php). 
 
 Compatibility: tested on PHP 8.4, PHP 8.5
 
